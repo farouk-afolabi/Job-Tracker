@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/Job-Tracker/static/css/main.4efb37a3.css",
-    "main.js": "/Job-Tracker/static/js/main.9bc8bdb7.js",
+    "main.js": "/Job-Tracker/static/js/main.d6ad7a58.js",
     "static/js/206.2f223b76.chunk.js": "/Job-Tracker/static/js/206.2f223b76.chunk.js",
     "index.html": "/Job-Tracker/index.html"
   },
   "entrypoints": [
     "static/css/main.4efb37a3.css",
-    "static/js/main.9bc8bdb7.js"
+    "static/js/main.d6ad7a58.js"
   ]
 }
